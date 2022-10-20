@@ -7,7 +7,7 @@ you need :
 * nsis if you want to package and distribute with : 
 * * **INetC **(https://londoncitysl.com/genesis/dependencies/nsis/INetC.dll)
 * * **nsis7z **(https://londoncitysl.com/genesis/dependencies/nsis/nsis7z.dll) 
-* * **StdUtils **(https://londoncitysl.com/genesis/dependencies/nsis/StdUtils.dll --output /tmp/nsis/StdUtils.dll and https://londoncitysl.com/genesis/dependencies/nsis/StdUtils.nsh --output /tmp/nsis/StdUtils.nsh)
+* * **StdUtils **(https://londoncitysl.com/genesis/dependencies/nsis/StdUtils.dll and https://londoncitysl.com/genesis/dependencies/nsis/StdUtils.nsh)
 
 Copy the nsis dlls in C:/Program Files (x86)/NSIS/Plugins/x86-unicode/
 and the nsh in C:/Program Files (x86)/NSIS/Include/
