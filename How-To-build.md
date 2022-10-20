@@ -17,8 +17,8 @@ Install the following python package :
 **pip install autobuild llbase**
 
 ## Download dependencies
-Download dependencies here and unzip the content in c:\temp\ on your build machine
-https://londoncitysl.com/genesis/dependencies/public/public_depencies.zip
+Download dependencies here (https://londoncitysl.com/genesis/dependencies/public/public_depencies.zip) and unzip the content in c:\temp\ on your build machine
+
 
 
 ## Prepare the build for test version
