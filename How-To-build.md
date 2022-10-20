@@ -23,9 +23,13 @@ https://londoncitysl.com/genesis/dependencies/public/public_depencies.zip
 
 ## Prepare the build for test version
 with a CMD window (not powershell window), in the Genesis-Eve folder, run 
+
 `_autobuild configure -cRelease -A64 -- -DUSE_FMODSTUDIO:BOOL=ON -DVIEWER_CHANNEL_BASE="Genesis" -DVIEWER_CHANNEL_TYPE=Test'_`
+
 or
+
 `_autobuild configure -cRelease -A64 -- -DVIEWER_CHANNEL_BASE="Genesis" -DVIEWER_CHANNEL_TYPE=Test'_`
+
 if you don't have a fmodstudio license
 
 ## compiling and building
