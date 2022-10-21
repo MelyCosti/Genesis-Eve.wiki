@@ -16,21 +16,13 @@ and the nsh in C:/Program Files (x86)/NSIS/Include/
 Install the following python package : 
 **pip install autobuild llbase**
 
-## Download dependencies
-Download dependencies here (https://londoncitysl.com/genesis/dependencies/public/public_depencies.zip) and unzip the content in c:\temp\ on your build machine
-
-
 
 ## Prepare the build for test version
 with a CMD window (not powershell window), in the Genesis-Eve folder, run 
 
-`autobuild configure -cRelease -A64 -- -DUSE_FMODSTUDIO:BOOL=ON -DVIEWER_CHANNEL_BASE="Genesis" -DVIEWER_CHANNEL_TYPE=Test'`
-
-or
 
 `autobuild configure -cRelease -A64 -- -DVIEWER_CHANNEL_BASE="Genesis" -DVIEWER_CHANNEL_TYPE=Test'`
 
-if you don't have a fmodstudio license
 
 ## compiling and building
 with a CMD window (not powershell window), in the Genesis-Eve folder, run
